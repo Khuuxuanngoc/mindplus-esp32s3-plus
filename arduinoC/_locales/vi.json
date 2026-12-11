@@ -1,0 +1,11 @@
+{
+  "makereduS3Plus.setDigitalPin|block": "ghi chân digital [PIN] mức [LEVEL]",
+  "makereduS3Plus.readDigitalPin|block": "đọc chân digital [PIN]",
+  "makereduS3Plus.readAnalogPin|block": "đọc chân analog [PIN]",
+  "makereduS3Plus.setPwmPin|block": "xuất PWM chân [PIN] giá trị [VALUE]",
+  "makereduS3Plus.setOnboardRgb|block": "đặt màu RGB48 trên mạch R:[R] G:[G] B:[B]",
+  "makereduS3Plus.turnOffOnboardRgb|block": "tắt đèn RGB48 trên mạch",
+  "makereduS3Plus.initDefaultI2c|block": "khởi tạo I2C mặc định (SDA=IO8, SCL=IO9)",
+  "makereduS3Plus.PinLevel.HIGH|menu": "Cao (HIGH)",
+  "makereduS3Plus.PinLevel.LOW|menu": "Thấp (LOW)"
+}

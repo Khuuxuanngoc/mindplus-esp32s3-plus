@@ -1,0 +1,11 @@
+{
+  "makereduS3Plus.setDigitalPin|block": "set digital pin [PIN] output [LEVEL]",
+  "makereduS3Plus.readDigitalPin|block": "read digital pin [PIN]",
+  "makereduS3Plus.readAnalogPin|block": "read analog pin [PIN]",
+  "makereduS3Plus.setPwmPin|block": "set PWM pin [PIN] value [VALUE]",
+  "makereduS3Plus.setOnboardRgb|block": "set onboard RGB48 color R:[R] G:[G] B:[B]",
+  "makereduS3Plus.turnOffOnboardRgb|block": "turn off onboard RGB48",
+  "makereduS3Plus.initDefaultI2c|block": "init default I2C (SDA=IO8, SCL=IO9)",
+  "makereduS3Plus.PinLevel.HIGH|menu": "HIGH",
+  "makereduS3Plus.PinLevel.LOW|menu": "LOW"
+}

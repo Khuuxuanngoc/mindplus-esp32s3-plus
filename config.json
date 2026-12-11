@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "MakerEdu ESP32-S3+",
+    "vi": "MakerEdu ESP32-S3+"
+  },
+  "description": {
+    "en": "MakerEdu ESP32-S3-N16R8 Development Board (Uno Form Factor) - VNEHC.COM/K0004",
+    "vi": "Bo mạch phát triển MakerEdu ESP32-S3-N16R8 chuẩn Uno - VNEHC.COM/K0004"
+  },
+  "author": "MakerEdu",
+  "email": "support@makeredu.vn",
+  "license": "MIT",
+  "isBoard": true,
+  "id": "makeredu_esp32s3_plus",
+  "version": "1.0.0",
+  "platform": ["win", "mac"],
+  "asset": {
+    "arduinoC": {
+      "dir": "arduinoC/",
+      "version": "1.0.0",
+      "board": ["esp32", "esp32s3"],
+      "main": "main.ts",
+      "compile": {
+        "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=default,FlashMode=qio,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,PSRAM=opi"
+      }
+    }
+  }
+}
